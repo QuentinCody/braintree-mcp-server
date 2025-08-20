@@ -1,4 +1,5 @@
 # Braintree MCP Server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/QuentinCody/braintree-mcp-server)](https://archestra.ai/mcp-catalog/quentincody__braintree-mcp-server)
 
 An unofficial Model Context Protocol (MCP) server for interacting with PayPal Braintree payment processing services.
 
