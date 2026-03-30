@@ -48,6 +48,10 @@ Use an MCP client that supports SSE transport and connect to `http://127.0.0.1:8
 
 This server implements the Model Context Protocol (MCP) specification to provide AI assistant models with direct, structured access to Braintree's payment processing capabilities via GraphQL API. It enables AI systems to perform payment operations like fetching transactions, creating payments, and managing customer data through MCP tools.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/quentincody-braintree-mcp-server).
+
 ## Installation
 
 1. Clone this repository
